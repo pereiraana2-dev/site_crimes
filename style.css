@@ -1,0 +1,35 @@
+  <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #17131F;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            font-family: "Rubik", sans-serif;
+        }
+
+        .titulo {
+            font-family: "Rubik", sans-serif;
+            color: #D9B7E8;
+            font-size: 60px;
+            margin: 10px;
+
+
+        }
+
+        .container {
+            margin: 10px;
+        }
+
+        .b {
+            font-size: 20px;
+            color: #292131;
+            background-color: #D9B7E8;
+            border: #D9B7E8 2px solid;
+            border-radius: 5px;
+            padding: 10px;
+        }
